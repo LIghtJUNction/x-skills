@@ -1,0 +1,13 @@
+# Local raw X API dumps (do not upload to GitHub)
+raw/
+
+# Local progress tracking file (do not upload to GitHub)
+PROGRESS.md
+progress.md
+
+# OS / Editor / Temp files
+.DS_Store
+*.swp
+*.swo
+*.tmp
+.env
